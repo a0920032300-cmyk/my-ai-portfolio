@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2e9">
+  <meta name="description" content="余美琴的 AI LINE 貼圖創作日記：從生活照片出發，記錄孫子日常表情、個人 Q 版貼圖、創作歷程與學習收穫。">
+  <title>我的 AI 貼圖創作日記｜余美琴</title>
+  <style>
+    :root{--bg:#fbf7f0;--paper:#fffdf9;--ink:#493d35;--muted:#786b60;--accent:#c97868;--accent2:#d9a78e;--line:#eadfd2;--soft:#f4e9dd;--shadow:0 14px 40px rgba(91,65,45,.09);--radius:24px;color-scheme:light}
+    [data-theme="dark"]{--bg:#211f1d;--paper:#302b28;--ink:#f7eee5;--muted:#c9b9aa;--accent:#efaa96;--accent2:#d9a78e;--line:#514740;--soft:#3a322e;--shadow:0 14px 40px rgba(0,0,0,.24);color-scheme:dark}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif;font-size:20px;line-height:1.8;letter-spacing:.02em}a{color:inherit}button{font:inherit}img{max-width:100%;display:block} .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--paper);padding:12px;z-index:1000}
+    .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:800;font-size:18px;text-decoration:none;white-space:nowrap}.navlinks{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.navlinks a,.iconbtn{font-size:16px;text-decoration:none;padding:8px 12px;border-radius:999px;color:var(--muted)}.navlinks a:hover,.iconbtn:hover{background:var(--soft);color:var(--ink)}.iconbtn{border:1px solid var(--line);background:var(--paper);min-height:44px;cursor:pointer}
+    main{overflow:hidden}.wrap{width:min(1100px,calc(100% - 40px));margin-inline:auto}.hero{padding:72px 0 54px;position:relative}.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:42px;align-items:center}.eyebrow{font-size:15px;letter-spacing:.18em;color:var(--accent);font-weight:800}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.18;margin:14px 0 10px;letter-spacing:.01em}.hero h2{font-size:clamp(23px,3vw,32px);font-weight:600;color:var(--accent);margin:0 0 22px}.hero p{color:var(--muted);max-width:540px}.hero-art{background:var(--paper);border:1px solid var(--line);border-radius:34px;padding:16px;box-shadow:var(--shadow);transform:rotate(1deg)}.hero-art img{width:100%;border-radius:24px}.hero-note{display:inline-block;background:var(--soft);padding:8px 18px;border-radius:999px;color:var(--muted);font-size:16px;margin-top:12px}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:10px 24px;border-radius:999px;background:var(--accent);color:white;text-decoration:none;font-weight:750;margin-top:16px;box-shadow:0 8px 20px rgba(201,120,104,.2)}
+    section{padding:62px 0}.section-head{margin-bottom:28px}.section-no{color:var(--accent);font-weight:800;font-size:15px;letter-spacing:.16em}.section-head h2{font-size:clamp(30px,4vw,42px);line-height:1.3;margin:8px 0}.section-head p{margin:0;color:var(--muted)}.paper{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,4vw,38px);box-shadow:var(--shadow)}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.quote{font-size:clamp(23px,3vw,30px);line-height:1.55;color:var(--accent);font-weight:750;margin:0 0 14px}.story-card p{margin:0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.work-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:12px;box-shadow:var(--shadow);min-width:0}.work-card button{display:block;width:100%;border:0;padding:0;background:transparent;cursor:zoom-in;border-radius:14px;overflow:hidden}.work-card img{width:100%;height:230px;object-fit:contain;background:#f5eee5;border-radius:14px;transition:transform .35s}.work-card button:hover img{transform:scale(1.025)}.work-card h3{font-size:21px;margin:12px 6px 2px}.work-card p{font-size:16px;color:var(--muted);margin:0 6px 6px}.wide-card{grid-column:span 2}.wide-card img{height:290px}.gif-card img{object-fit:contain;background:#fff}.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px}.step b{display:block;color:var(--accent);font-size:16px}.step h3{margin:5px 0;font-size:21px}.step p{font-size:17px;color:var(--muted);margin:0}.video-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}.video-poster{min-height:220px;display:grid;place-items:center;text-align:center;background:linear-gradient(135deg,#f1dfcf,#f9eee3);border-radius:18px;padding:24px;color:#59473c}.play{border:0;border-radius:999px;background:var(--accent);color:white;min-width:76px;min-height:76px;font-size:30px;cursor:pointer}.video-box video{width:100%;max-height:580px;border-radius:16px;background:#111;margin-top:12px}.video-caption{font-size:17px;color:var(--muted);margin:12px 4px 0}.reflection{display:grid;gap:18px}.reflection article{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 28px}.reflection h3{font-size:25px;margin:0 0 12px;color:var(--accent)}.reflection p{margin:0;white-space:pre-line}.reflection .raw-note{font-size:15px;color:var(--muted);margin-top:10px}.closing{text-align:center;padding:70px 24px;background:var(--soft);border-radius:32px}.closing h2{font-size:clamp(30px,4vw,44px);margin:0 0 10px}.closing p{max-width:700px;margin:0 auto;color:var(--muted)}footer{padding:35px 20px 55px;text-align:center;color:var(--muted);font-size:16px}
+    .lightbox{position:fixed;inset:0;background:rgba(20,17,15,.88);z-index:100;display:none;align-items:center;justify-content:center;padding:22px}.lightbox.open{display:flex}.lightbox figure{margin:0;max-width:min(1000px,90vw);max-height:90vh;display:grid;justify-items:center;gap:12px}.lightbox img{max-height:78vh;max-width:100%;object-fit:contain;background:#fff;border-radius:12px}.lightbox figcaption{color:white;text-align:center;font-size:18px}.lb-controls{display:flex;gap:12px}.lb-controls button,.close-lightbox{min-height:56px;min-width:56px;border:1px solid #ffffff66;border-radius:999px;background:#ffffff18;color:white;cursor:pointer}.close-lightbox{position:absolute;top:18px;right:18px;font-size:25px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:24px}.hero{padding-top:42px}.hero-art{max-width:620px;margin:auto}.gallery{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}.story-grid{grid-template-columns:1fr}.nav{align-items:flex-start}.navlinks{gap:2px}.navlinks a{font-size:14px;padding:7px 8px}.brand{font-size:16px;margin-top:8px}}
+    @media(max-width:520px){body{font-size:19px}.wrap{width:min(100% - 28px,1100px)}.nav{display:block;padding:8px 14px}.navlinks{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:4px 0}.navlinks a{white-space:nowrap}.hero{padding:34px 0}.gallery{grid-template-columns:1fr 1fr;gap:10px}.work-card{padding:8px}.work-card img{height:155px}.work-card h3{font-size:18px}.work-card p{font-size:15px}.wide-card{grid-column:span 2}.wide-card img{height:210px}.process{grid-template-columns:1fr}.paper{padding:22px}.reflection article{padding:20px}.reflection p{font-size:18px}.section-head{margin-bottom:20px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="topbar"><nav class="nav" aria-label="主要導覽"><a class="brand" href="#home">余美琴｜AI 貼圖創作日記</a><div class="navlinks"><a href="#begin">創作初心</a><a href="#works">貼圖作品</a><a href="#process">創作歷程</a><a href="#growth">學習成長</a><a href="#story">分享與感動</a><button class="iconbtn" id="themeToggle" type="button" aria-label="切換深色模式">☾ 深色</button></div></nav></header>
+<main id="main">
+  <section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">MY AI STICKER JOURNEY</div><h1>我的 AI 貼圖<br>創作日記</h1><h2>從生活照片到多變貼圖</h2><p>我是余美琴，這次我運用 AI，將生活中的人物照片轉化成不同風格的 LINE 貼圖，記錄我的創作過程與學習收穫。</p><a class="cta" href="#works">開始欣賞作品　↓</a><div class="hero-note">一張照片，可以有多少種不同的表情？</div></div><div class="hero-art"><img src="assets/1000012596.jpg" alt="孫子日常表情 LINE 貼圖合輯，包含開心、拜託、哈哈哈、生氣與晚安等表情"></div></div></section>
+  <section id="begin"><div class="wrap"><div class="section-head"><div class="section-no">01 / WHY</div><h2>創作初心｜從生活照片開始</h2><p>一個直覺的想法，留下孫子的可愛模樣。</p></div><div class="paper story-grid"><div class="story-card"><p class="quote">「竟然要製作 LINE 貼圖，就用孫子的照片留下可愛的貼圖樣子。」</p><p>孫子從出生開始就是由我親手照顧。這份創作從熟悉的日常表情開始，把生活中的喜怒哀樂轉化成貼圖。</p></div><div class="story-card"><p class="quote">讓熟悉的生活照片，出現更多不同樣貌。</p><p>這次選擇孫子作為貼圖主角，靈感來自他平常自然出現的表情和動作，希望把日常點滴用另一種有趣的方式呈現。</p></div></div></div></section>
+  <section id="works"><div class="wrap"><div class="section-head"><div class="section-no">02 / MY WORKS</div><h2>貼圖作品｜我的貼圖收藏</h2><p>點選圖片即可放大欣賞；可使用左右方向鍵切換。</p></div><div class="gallery" id="gallery">
+    <article class="work-card wide-card"><button data-image="1000012596.jpg" data-caption="孫子的日常表情貼圖合輯"><img src="assets/1000012596.jpg" alt="孫子日常表情貼圖合輯，紅色上衣人物呈現多種表情"></button><h3>孫子的日常表情</h3><p>開心、生氣、抱抱、晚安等生活表情。</p></article>
+    <article class="work-card wide-card"><button data-image="1000012588.png" data-caption="個人 Q 版人物貼圖合輯"><img src="assets/1000012588.png" alt="個人 Q 版人物貼圖合輯，包含發財啦、生日快樂、加油、讚啦、謝謝等文字"></button><h3>個人 Q 版人物</h3><p>發財啦、生日快樂、加油、讚啦、謝謝等生活用語。</p></article>
+    <article class="work-card wide-card"><button data-image="1000012579.jpg" data-caption="LINE 靜態貼圖與動態貼圖製作畫面"><img src="assets/1000012579.jpg" alt="LINE 貼圖編輯畫面，左側為靜態貼圖，右側為動態貼圖"></button><h3>LINE 貼圖製作紀錄</h3><p>靜態貼圖與動態貼圖的製作畫面。</p></article>
+    <article class="work-card"><button data-image="1000012363.png" data-caption="讚啦貼圖"><img src="assets/1000012363.png" alt="女性 Q 版人物比讚，搭配讚啦文字"></button><h3>讚啦</h3><p>個人 Q 版貼圖。</p></article>
+    <article class="work-card"><button data-image="1000011763.png" data-caption="哈囉貼圖"><img src="assets/1000011763.png" alt="Q 版人物揮手打招呼，搭配哈囉文字"></button><h3>哈囉</h3><p>人物打招呼貼圖。</p></article>
+    <article class="work-card"><button data-image="1000011778.png" data-caption="補充水分貼圖"><img src="assets/1000011778.png" alt="Q 版人物拿水瓶喝水，搭配補充水分文字"></button><h3>補充水分</h3><p>生活情境貼圖。</p></article>
+    <article class="work-card"><button data-image="1000011701.png" data-caption="眼冒金星貼圖"><img src="assets/1000011701.png" alt="大人與小朋友互動畫面，搭配眼冒金星文字"></button><h3>眼冒金星</h3><p>人物互動貼圖。</p></article>
+    <article class="work-card"><button data-image="1000011710.png" data-caption="跳躍貼圖"><img src="assets/1000011710.png" alt="大人與小朋友一起跳躍的 Q 版貼圖"></button><h3>跳躍</h3><p>人物互動貼圖。</p></article>
+    <article class="work-card"><button data-image="1000011483.jpg" data-caption="燃燒脂肪貼圖"><img src="assets/1000011483.jpg" alt="運動風格 Q 版女性人物貼圖，搭配燃燒脂肪文字"></button><h3>燃燒脂肪</h3><p>趣味個人貼圖。</p></article>
+    <article class="work-card gif-card"><button data-image="活力少女加油貼圖合輯.gif" data-caption="活力少女加油貼圖動態合輯"><img src="assets/活力少女加油貼圖合輯.gif" alt="活力少女 Q 版人物動態貼圖合輯"></button><h3>活力少女加油</h3><p>動態貼圖合輯，點擊可放大觀看。</p></article>
+    <article class="work-card wide-card"><button data-image="可愛辛苦了療癒貼圖組.png" data-caption="可愛辛苦了療癒貼圖組"><img src="assets/可愛辛苦了療癒貼圖組.png" alt="可愛辛苦了療癒貼圖組"></button><h3>可愛辛苦了療癒貼圖組</h3><p>8 款擦汗、喝水與抱抱愛心的辛苦了療癒貼圖。</p></article>
+    <article class="work-card wide-card"><button data-image="療癒系女子與貓咪睏倦貼圖集.png" data-caption="療癒系女子與貓咪睏倦貼圖集"><img src="assets/療癒系女子與貓咪睏倦貼圖集.png" alt="療癒系女子與貓咪睏倦貼圖集"></button><h3>療癒系女子與貓咪睏倦貼圖集</h3><p>12 款與橘白貓咪一起打哈欠、伸懶腰與午睡的日常貼圖。</p></article>
+    <article class="work-card wide-card"><button data-image="可愛女孩歡樂貼圖動畫序列.png" data-caption="可愛女孩歡樂貼圖動畫序列"><img src="assets/可愛女孩歡樂貼圖動畫序列.png" alt="可愛女孩歡樂貼圖動畫序列"></button><h3>可愛女孩歡樂貼圖動畫序列</h3><p>12 格開心歡呼、比讚與雙手比愛心的動態連環圖。</p></article>
+    <article class="work-card"><button data-image="fullscreen_popup/01.png" data-caption="全螢幕貼圖：感恩"><img src="assets/fullscreen_popup/01.png" alt="全螢幕貼圖：感恩"></button><h3>全螢幕貼圖・感恩</h3><p>全螢幕動態貼圖系列（01 感恩）。</p></article>
+    <article class="work-card"><button data-image="fullscreen_popup/02.png" data-caption="全螢幕貼圖：超愛你"><img src="assets/fullscreen_popup/02.png" alt="全螢幕貼圖：超愛你"></button><h3>全螢幕貼圖・超愛你</h3><p>全螢幕動態貼圖系列（02 超愛你）。</p></article>
+    <article class="work-card"><button data-image="fullscreen_popup/03.png" data-caption="全螢幕貼圖：辛苦了"><img src="assets/fullscreen_popup/03.png" alt="全螢幕貼圖：辛苦了"></button><h3>全螢幕貼圖・辛苦了</h3><p>全螢幕動態貼圖系列（03 辛苦了）。</p></article>
+    <article class="work-card"><button data-image="fullscreen_popup/04.png" data-caption="全螢幕貼圖：睏了"><img src="assets/fullscreen_popup/04.png" alt="全螢幕貼圖：睏了"></button><h3>全螢幕貼圖・睏了</h3><p>全螢幕動態貼圖系列（04 睏了）。</p></article>
+    <article class="work-card"><button data-image="fullscreen_popup/05.png" data-caption="全螢幕貼圖：加油"><img src="assets/fullscreen_popup/05.png" alt="全螢幕貼圖：加油"></button><h3>全螢幕貼圖・加油</h3><p>全螢幕動態貼圖系列（05 加油）。</p></article>
+    <article class="work-card"><button data-image="fullscreen_popup/06.png" data-caption="全螢幕貼圖：掰掰"><img src="assets/fullscreen_popup/06.png" alt="全螢幕貼圖：掰掰"></button><h3>全螢幕貼圖・掰掰</h3><p>全螢幕動態貼圖系列（06 掰掰）。</p></article>
+    <article class="work-card"><button data-image="fullscreen_popup/07.png" data-caption="全螢幕貼圖：耶"><img src="assets/fullscreen_popup/07.png" alt="全螢幕貼圖：耶"></button><h3>全螢幕貼圖・耶</h3><p>全螢幕動態貼圖系列（07 耶）。</p></article>
+    <article class="work-card"><button data-image="fullscreen_popup/08.png" data-caption="全螢幕貼圖：一路順風"><img src="assets/fullscreen_popup/08.png" alt="全螢幕貼圖：一路順風"></button><h3>全螢幕貼圖・一路順風</h3><p>全螢幕動態貼圖系列（08 一路順風）。</p></article>
+  </div></div></section>
+  <section id="process"><div class="wrap"><div class="section-head"><div class="section-no">03 / HOW</div><h2>創作歷程｜從嘗試到完成</h2><p>從一個想法，到一組會動的貼圖。</p></div><div class="process"><article class="step"><b>STEP 01</b><h3>第一次嘗試</h3><p>從生活照片與靜態貼圖開始，帶著興奮的心情動手創作。</p></article><article class="step"><b>STEP 02</b><h3>反覆修改</h3><p>遇到不滿意的圖片，就請 AI 重新創作新的版本。</p></article><article class="step"><b>STEP 03</b><h3>挑戰動態</h3><p>從靜態貼圖、動態貼圖到全螢幕貼圖，難度逐步增加。</p></article><article class="step"><b>STEP 04</b><h3>完成作品</h3><p>經過一道道關卡，完成作品時，心情是開心與滿足。</p></article></div><div class="video-box" style="margin-top:22px"><div class="video-poster" id="videoPoster"><div><button class="play" id="playVideo" type="button" aria-label="播放創作影片">▶</button><p>透過影片，一起看看我製作 LINE 動態貼圖的過程。</p></div></div><video id="creationVideo" controls preload="none" playsinline hidden aria-label="LINE 動態貼圖創作影片"><source src="assets/1000012598.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video><p class="video-caption">點擊播放後即可觀看；影片提供原始檔案，不另外修改。</p></div></div></section>
+  <section id="growth"><div class="wrap"><div class="section-head"><div class="section-no">04 / GROWTH</div><h2>學習成長｜原來我也做得到</h2><p>從不熟悉到完成作品，我學會了什麼？</p></div><div class="paper story-grid"><div><p class="quote">「學會了叫 AI 製作貼圖。」</p><p>從不熟悉 AI 工具，到慢慢學會如何與 AI 溝通、對話，再透過反覆修改，讓作品逐漸接近自己想要的樣子。</p></div><div><p class="quote">「完成了不可能的任務。」</p><p>這次的成就感，是原本覺得不可能完成的任務，最後竟然真的做到了。未來也希望把 AI 運用在海報、文書文件及簡報等工作。</p></div></div></div></section>
+  <section id="story"><div class="wrap"><div class="section-head"><div class="section-no">05 / STORY</div><h2>分享與感動｜讓貼圖更貼近生活</h2><p>當貼圖走進生活，發生了什麼故事？</p></div><div class="paper"><p class="quote">「家人很開心地猜貼圖照片是誰呀。」</p><p>分享給家人時，大家很開心地猜著貼圖照片裡的人是誰。讓我驚喜的是，原本生活中的一張照片，經過 AI 創作，竟然可以呈現出這麼多不同的表情和樣貌。</p></div></div></section>
+  <section id="raw"><div class="wrap"><div class="section-head"><div class="section-no">06 / MY WORDS</div><h2>我的創作心得原文</h2><p>以下保留原始填寫內容；僅依四個面向分段排版。</p></div><div class="reflection">
+    <article><h3>WHY — 創作初心</h3><p>為什麼想設計這組貼圖？直覺給我就是竟然要製作做LINE貼圖就用孫子的照片留下可愛的貼圖樣子
+
+角色選擇： 為什麼選擇這個人物作為貼圖主角？有什麼特別的意義？我會選孫子 作為貼圖的主角主要是我的第一直覺,孫子是從他出生就是我自己親手照顧
+
+主題發想： 為什麼選擇這些表情、動作或生活情境？這些貼圖裡的表情跟孫子日常的表現都會出現
+
+創作期待： 希望透過這組貼圖，傳遞什麼樣的心情或訊息？我希望傳遞的是孫子日常的喜怒哀樂</p></article>
+    <article><h3>HOW — 創作歷程</h3><p>從一個想法到一組會動的貼圖。
+
+創作過程： 從靜態貼圖、動態貼圖到全螢幕貼圖，經歷了哪些創作階段？在創作的過程中從剛開始的興奮到有點難度在到困難度增加最後的完成後的心情是開心終於完成了作品
+
+印象深刻： 哪一種貼圖的製作最讓你印象深刻？為什麼？全螢幕的動態貼圖是讓我最燒腦的一個部分因為上架到販售都是一個關卡直到販售成功
+
+挑戰突破： 創作過程遇到什麼困難？如何運用 AI 解決問題？創作過程中如遇到不滿意的圖片我就會叫AI從心在創作新的版本給我
+
+成果展示： 分享最滿意的一張貼圖，說明它的特色與創作巧思。最滿意的是孫子生氣的貼圖特色是生氣的樣子真像生活的樣子</p></article>
+    <article><h3>GROWTH — 學習與成長</h3><p>從不熟悉到完成作品，我學會了什麼？我學會了透過AI可以製作LINE貼圖
+
+技能成長： 從不熟悉 AI 工具，到能獨立完成貼圖，學到了哪些新技能？學會了叫AI製作貼圖
+
+思考改變： 在與 AI 互動、反覆修改的過程中，對 AI 有什麼新的認識？可以跟AI溝通對話
+
+自我突破： 完成作品後，最有成就感的是什麼？成就館就是完成了不可能的任務
+
+未來應用： 這次學到的 AI 技能，未來還可以應用在哪些地方？AI還可以用韻在製作海報文書文件寫簡報等工作</p></article>
+    <article><h3>STORY — 分享與感動</h3><p>當貼圖走進生活，發生了什麼故事？讓貼圖更貼近生活
+
+作品分享： 第一次將貼圖分享給家人或朋友時，他們有什麼反應？分享給家人時他們很開心地猜貼圖照片是誰呀
+
+溫馨互動： 使用貼圖的過程中，有沒有發生令人感動、驚喜或有趣的故事？驚喜的是貼圖照片怎麼可以這麼多的樣貌
+
+情感連結： 這組貼圖是否讓家人之間的互動變得更有趣、更親近？x
+
+創作體悟： 透過這次經驗，對科技、創作與人際互動有什麼新的感受？x</p><p class="raw-note">原文中的「x」為原始填寫內容，依照保留原文原則一併呈現。</p></article>
+    <article><h3>這次創作最大的收穫</h3><p>思考訂定主題：這次 AI LINE 貼圖創作，帶給自己最大的收穫是什麼？能夠運用AI學習到原來生活照片也可以有多種樣貌不在只是單一的樣子</p></article>
+  </div></div></section>
+  <section><div class="wrap"><div class="closing"><h2>每一次嘗試，都是新的收穫</h2><p>從一張生活照片開始，透過 AI 看見不同的可能，也讓我發現，原來自己還能學會這麼多新的事物。</p><p style="margin-top:18px;font-weight:750;color:var(--ink)">余美琴｜AI LINE 貼圖創作紀錄</p><a class="cta" href="#home">回到最上方 ↑</a></div></div></section>
+</main>
+<footer>余美琴｜我的 AI 貼圖創作日記</footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="貼圖放大檢視"><button class="close-lightbox" id="closeLightbox" type="button" aria-label="關閉圖片">×</button><figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption><div class="lb-controls"><button id="prevImage" type="button" aria-label="上一張">← 上一張</button><button id="nextImage" type="button" aria-label="下一張">下一張 →</button></div></figure></div>
+<script>
+  const root=document.documentElement;
+  const themeToggle=document.getElementById('themeToggle');
+  const savedTheme=localStorage.getItem('mei-theme');
+  if(savedTheme==='dark')root.setAttribute('data-theme','dark');
+  function updateThemeButton(){const dark=root.getAttribute('data-theme')==='dark';themeToggle.textContent=dark?'☀ 明亮':'☾ 深色';themeToggle.setAttribute('aria-label',dark?'切換明亮模式':'切換深色模式')}
+  updateThemeButton();themeToggle.addEventListener('click',()=>{const dark=root.getAttribute('data-theme')==='dark';root.setAttribute('data-theme',dark?'light':'dark');localStorage.setItem('mei-theme',dark?'light':'dark');updateThemeButton()});
+  const items=[...document.querySelectorAll('#gallery .work-card button')];let current=0;const box=document.getElementById('lightbox'),lbImg=document.getElementById('lightboxImage'),lbCap=document.getElementById('lightboxCaption');
+  function showImage(i){current=(i+items.length)%items.length;const b=items[current];lbImg.src='assets/'+b.dataset.image;lbImg.alt=b.querySelector('img').alt;lbCap.textContent=b.dataset.caption;box.classList.add('open');document.body.style.overflow='hidden';document.getElementById('closeLightbox').focus()}
+  function closeBox(){box.classList.remove('open');document.body.style.overflow='';items[current].focus()}
+  items.forEach((b,i)=>b.addEventListener('click',()=>showImage(i)));
+  document.getElementById('closeLightbox').addEventListener('click',closeBox);document.getElementById('prevImage').addEventListener('click',()=>showImage(current-1));document.getElementById('nextImage').addEventListener('click',()=>showImage(current+1));
+  box.addEventListener('click',e=>{if(e.target===box)closeBox()});document.addEventListener('keydown',e=>{if(!box.classList.contains('open'))return;if(e.key==='Escape')closeBox();if(e.key==='ArrowLeft')showImage(current-1);if(e.key==='ArrowRight')showImage(current+1)});
+  let touchX=0;box.addEventListener('touchstart',e=>{touchX=e.changedTouches[0].screenX},{passive:true});box.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-touchX;if(Math.abs(dx)>55)showImage(current+(dx<0?1:-1))},{passive:true});
+  const play=document.getElementById('playVideo'),video=document.getElementById('creationVideo'),poster=document.getElementById('videoPoster');play.addEventListener('click',()=>{poster.hidden=true;video.hidden=false;video.play().catch(()=>{video.controls=true})});
+</script>
+</body>
+</html>
